@@ -1,0 +1,19 @@
+[OK] Web crawler 模块导入成功
+[OK] HTML parser 模块导入成功
+[OK] Markdown converter 模块导入成功
+
+[TEST] 测试网页抓取...
+[OK] 网页抓取成功，内容长度: 3739
+
+[TEST] 测试HTML解析...
+[OK] HTML解析成功，元数据: {'title': 'Herman Melville - Moby-Dick', 'description': '', 'keywords': [], 'language': 'zh-CN', 'url': 'https://httpbin.org/html'}
+
+[TEST] 测试Markdown转换...
+[OK] Markdown转换成功，内容长度: 3597
+
+[PREVIEW] Markdown预览:
+# Herman Melville - Moby-Dick
+
+Availing himself of the mild, summer-cool weather that now reigned in these latitudes, and in preparation for the peculiarly active pursuits shortly to be anticipated, P...
+
+[DONE] 测试完成

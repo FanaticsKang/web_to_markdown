@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\cuda_related\project\load_web_info_to_LLM\test_basic_functionality.py", line 115, in <module>
+    success = main()
+              ^^^^^^
+  File "D:\cuda_related\project\load_web_info_to_LLM\test_basic_functionality.py", line 91, in main
+    print("\U0001f680 开始测试网页内容转换工具的基本功能\n")
+UnicodeEncodeError: 'gbk' codec can't encode character '\U0001f680' in position 0: illegal multibyte sequence

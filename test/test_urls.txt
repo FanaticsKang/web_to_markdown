@@ -1,0 +1,6 @@
+# 测试URL列表
+https://httpbin.org/html
+https://httpbin.org/xml
+https://httpbin.org/robots.txt
+# 注释行会被忽略
+https://httpbin.org/json

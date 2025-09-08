@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "D:\cuda_related\project\load_web_info_to_LLM\test_modules.py", line 10, in <module>
+    print("\u2705 Web crawler 模块导入成功")
+UnicodeEncodeError: 'gbk' codec can't encode character '\u2705' in position 0: illegal multibyte sequence
